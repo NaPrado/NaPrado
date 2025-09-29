@@ -8,17 +8,6 @@
 
 ## 🚀 Sobre mí
 
-```typescript
-const nahuel = {
-    pronouns: "he/him",
-    location: "Argentina 🇦🇷",
-    education: "Software Engineering @ ITBA",
-    interests: ["3D Graphics", "System Programming"],
-    currentFocus: "Learning the fundamentals of computer science",
-    funFact: "I debug code better when listening to video game soundtracks 🎮"
-};
-```
-
 ## 🎓 Actualmente estudiando
 
 ### 📚 Materias Actuales
