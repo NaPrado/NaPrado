@@ -6,8 +6,6 @@
 
 ---
 
-## 🚀 Sobre mí
-
 ## 🎓 Actualmente estudiando
 
 ### 📚 Materias Actuales
