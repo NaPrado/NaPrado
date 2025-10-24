@@ -11,6 +11,7 @@
 ### 📚 Materias Actuales
 - **Autómatas, Teoría de Lenguajes y Compiladores** - Emocionado por hacer un compilador 
 - **Protocolos de Comunicación** - Descubriendo el detras de como funcionan las redes
+- **Bases de datos** - Algebra y calculo relacional, esquema entidad relación, SQL y normalización
 
 ## 💻 Tech Stack
 
