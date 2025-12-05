@@ -5,6 +5,8 @@
 </div>
 
 ---
+## ⚒️ Trabajando en NETV
+<a href="https://www.linkedin.com/company/netv-s.a./" target="_blank" rel="noopener noreferrer"><img src="https://media.licdn.com/dms/image/v2/C4D0BAQE4CAy2bbBoyQ/company-logo_200_200/company-logo_200_200/0/1631319186171?e=1766620800&v=beta&t=baCAyO7vleiChq1C_cZGb-8dEaeGXFDidGVsi6SXUZI"/></a>
 
 ## 🎓 Actualmente estudiando
 
