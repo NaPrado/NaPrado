@@ -20,8 +20,7 @@
 
 ### 📚 Materias actuales
 
-- **Autómatas, Teoría de Lenguajes y Compiladores** – Metido en el mundo de los lenguajes formales y con ganas de construir un compilador.
-- **Protocolos de Comunicación** – Entendiendo cómo funcionan las redes por debajo (TCP/IP, enrutamiento, etc.).
+- **Cloud Computing** – Descubriendo como funcionan los servicios de la nube (principalmente en AWS)
 - **Bases de Datos** – Álgebra y cálculo relacional, modelo entidad-relación, SQL y normalización.
 
 ---
