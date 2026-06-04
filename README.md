@@ -63,8 +63,6 @@ Kernel experimental x86_64 escrito en C y Assembly.
 
 - ☁️ Cloud Computing
 - 🗄️ Bases de Datos
-- 🧮 Álgebra y cálculo relacional
-- 🏗️ Arquitectura de sistemas
 
 ---
 
