@@ -1,107 +1,165 @@
-# 👋 ¡Hola! Soy Nahuel Prado
+# 👋 Hola, soy Nahuel Prado
+
+Backend Developer especializado en Python, Flask y sistemas cloud.
+
+Actualmente construyendo APIs, automatizaciones e infraestructura usando AWS, Docker y Linux.
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Backend+Developer+with+Flask;Next.js+when+needed;Always+Learning!" alt="Typing SVG" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naprado)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niprado)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naprado@itba.edu.ar)
+
 </div>
 
 ---
 
-## ⚒️ Trabajando en NETV
+<div align="center">
 
-<a href="https://www.linkedin.com/company/netv-s.a./" target="_blank" rel="noopener noreferrer">
-  <img src="https://media.licdn.com/dms/image/v2/C4D0BAQE4CAy2bbBoyQ/company-logo_200_200/company-logo_200_200/0/1631319186171?e=1766620800&v=beta&t=baCAyO7vleiChq1C_cZGb-8dEaeGXFDidGVsi6SXUZI" alt="NETV logo" width="120" />
-</a>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Backend+Developer+%7C+Python+%2B+Flask;Cloud+Computing+%26+AWS;Linux+%26+Systems+Programming;Always+Learning+New+Things" alt="Typing SVG" />
 
-> Principalmente desarrollo backend con Flask armando APIs y servicios, y cuando hace falta también hago frontend con Next.js.
+</div>
 
 ---
 
-## 🎓 Actualmente estudiando
+# 🚀 Sobre mí
 
-### 📚 Materias actuales
-
-- **Cloud Computing** – Descubriendo como funcionan los servicios de la nube (principalmente en AWS)
-- **Bases de Datos** – Álgebra y cálculo relacional, modelo entidad-relación, SQL y normalización.
+- 🧠 Backend-first developer con capacidades fullstack
+- ⚙️ Desarrollo APIs y servicios principalmente con Flask
+- ☁️ Aprendiendo y trabajando con AWS e infraestructura cloud
+- 🐧 Usuario diario de Linux
+- 🖥️ Interesado en sistemas, low-level programming y kernels
+- 📚 Estudiante de Ingeniería Informática en ITBA
 
 ---
 
-## 💻 Tech Stack
+# ⚒️ Actualmente trabajando en
+
+## 🏢 NETV
 
 <div align="center">
 
-### 🧠 Backend
+<a href="https://www.linkedin.com/company/netv-s.a./" target="_blank">
+  <img src="https://media.licdn.com/dms/image/v2/C4D0BAQE4CAy2bbBoyQ/company-logo_200_200/company-logo_200_200/0/1631319186171?e=1782345600&v=beta&t=N5k4UE8ArXqXpwEp3IT--v9fUnwpzbAl5rV4N5N4JXs" width="80" />
+</a>
+
+</div>
+
+Principalmente desarrollo backend con Flask armando APIs y servicios, y cuando hace falta también frontend con Next.js.
+
+---
+
+# 🚀 Featured Projects
+
+## 🖥️ GNA Kernel
+
+Kernel experimental x86_64 escrito en C y Assembly.
+
+**Stack:** C, Assembly, Low-Level Programming
+
+---
+
+# 🎓 Actualmente estudiando
+
+- ☁️ Cloud Computing
+- 🗄️ Bases de Datos
+- 🧮 Álgebra y cálculo relacional
+- 🏗️ Arquitectura de sistemas
+
+---
+
+# 💻 Tech Stack
+
+<div align="center">
+
+## 🧠 Backend
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🎨 Frontend
+---
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+## 🎨 Frontend
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🛠️ Otros lenguajes
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+## ⚙️ DevOps & Tools
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🛠️ Otros lenguajes
+
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logo=assemblyscript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### ⚙️ Herramientas & DevOps
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-
-</div>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-<table>
-<tr>
-<td width="50%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=NaPrado&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-
-</td>
-<td width="50%">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NaPrado&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NaPrado&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 </div>
 
 ---
 
-## 🤝 ¡Conectemos!
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=naprado&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naprado&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=naprado&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+# 🔥 Actualmente explorando
+
+- AWS
+- Arquitectura cloud
+- Docker & containers
+- Linux internals
+- Sistemas operativos
+- Backend architecture
+- Observabilidad e infraestructura
+
+---
+
+# 🤝 ¡Conectemos!
 
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naprado@itba.edu.ar)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NaPrado)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naprado)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niprado)
 
-</div>
-
-<div align="center">
-  <sub>Abierto a oportunidades como Backend Developer (Python/Flask) y roles Fullstack donde pueda aportar también con Next.js.</sub>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=NaPrado&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
+
+💼 Abierto a oportunidades como Backend Developer (Python/Flask) y roles Fullstack orientados a productos e infraestructura.
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=naprado&color=7aa2f7&style=flat-square&label=Profile+Views" />
+
 </div>
