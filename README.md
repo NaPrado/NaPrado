@@ -49,6 +49,23 @@ Principalmente desarrollo backend con Flask armando APIs y servicios, y cuando h
 
 ---
 
+## 🎓 Computer Society ITBA
+
+<div align="center">
+
+<a href="https://csitba.web.app/" target="_blank">
+  <img src="https://avatars.githubusercontent.com/u/73037073?s=200&v=4" width="80" />
+</a>
+
+</div>
+
+Actualmente soy **Head of IT** en Computer Society ITBA, liderando y colaborando en proyectos tecnológicos, infraestructura y desarrollo para la comunidad estudiantil.
+
+* 🌐 Website: https://csitba.web.app
+* 💻 GitHub: https://github.com/Computer-Society-ITBA
+
+---
+
 # 🚀 Featured Projects
 
 ## 🖥️ GNA Kernel
@@ -150,7 +167,7 @@ Kernel experimental x86_64 escrito en C y Assembly.
 
 <div align="center">
 
-💼 Abierto a oportunidades como Backend Developer (Python/Flask) y roles Fullstack orientados a productos e infraestructura.
+💼 Abierto a oportunidades como Backend Developer y roles Fullstack orientados a productos e infraestructura.
 
 </div>
 
@@ -161,3 +178,5 @@ Kernel experimental x86_64 escrito en C y Assembly.
 <img src="https://komarev.com/ghpvc/?username=naprado&color=7aa2f7&style=flat-square&label=Profile+Views" />
 
 </div>
+
+
