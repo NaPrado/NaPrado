@@ -59,7 +59,7 @@ Principalmente desarrollo backend con Flask armando APIs y servicios, y cuando h
 
 </div>
 
-Actualmente soy **Head of IT** en Computer Society ITBA, liderando y colaborando en proyectos tecnológicos, infraestructura y desarrollo para la comunidad estudiantil.
+ Durante el lapso de agosto 2025 a agosto 2026 fui **Head of IT** en Computer Society ITBA, liderando y colaborando en proyectos tecnológicos, infraestructura y desarrollo para la comunidad estudiantil. Actualmente soy **Co-Director** de Computer Society ITBA, organizando equipos de trabajo para potenciar nuestros eventos, como la QuantumJam y/o la HACKITBA.
 
 * 🌐 Website: https://csitba.web.app
 * 💻 GitHub: https://github.com/Computer-Society-ITBA
