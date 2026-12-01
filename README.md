@@ -4,7 +4,7 @@ Full Stack Developer con foco en backend (Python + Flask) e infraestructura clou
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nahuelprado.com-7AA2F7?style=for-the-badge&logo=astro&logoColor=white)](https://nahuelprado.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7AA2F7?style=for-the-badge&logo=astro&logoColor=white)](https://nahuelprado.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niprado)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naprado@itba.edu.ar)
 
@@ -51,10 +51,6 @@ Co-dirijo la Computer Society ITBA y dirijo la **QuantumJam 2026**, la hackathon
 ---
 
 ## 🛠️ Proyectos destacados
-
-### 🌐 [nahuelprado.com](https://nahuelprado.com)
-
-Mi portfolio y CV: sitio bilingüe (ES/EN) con Astro + Tailwind CSS, deployado en Vercel.
 
 ### 🖥️ GNA Kernel
 
@@ -127,7 +123,7 @@ Arquitectura cloud en AWS · Docker & containers · Linux internals y sistemas o
 
 💼 Abierto a oportunidades como **Full Stack** o **Backend Developer**, en productos e infraestructura.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nahuelprado.com-7AA2F7?style=for-the-badge&logo=astro&logoColor=white)](https://nahuelprado.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7AA2F7?style=for-the-badge&logo=astro&logoColor=white)](https://nahuelprado.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niprado)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naprado@itba.edu.ar)
 
