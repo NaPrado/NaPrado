@@ -110,10 +110,10 @@ Arquitectura cloud en AWS · Docker & containers · Linux internals y sistemas o
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=naprado&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naprado&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=naprado&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="180em" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="180em" />
 
 </div>
 
