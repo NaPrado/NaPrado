@@ -20,7 +20,6 @@ Full Stack Developer con foco en backend (Python + Flask) e infraestructura clou
 - ☁️ Trabajo con AWS e infraestructura cloud
 - 🐧 Usuario diario de Linux; me interesan los sistemas, el low-level y los kernels
 - 👨‍🏫 Ayudante de cátedra en ITBA: **Estructuras de Datos y Programación** e **Ingeniería del Software I**
-- 📈 Participo en una iniciativa de investigación de la universidad que analiza datos de crédito fintech del BCRA
 
 ---
 
